@@ -1,15 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>
-            title
-        </title>
+        <title>title</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link rel="stylesheet" href="assets/styles/index.css">
     </head>
 
     <body>
-        <h1>Sigma Skibidi</h1>
+        <div id="sidebar" class="sidebar-container">
+            <div class="sidebar-item sidebar-head">
+                <h2>Side Menu</h2>
+                <a class="sidemenu-toggle"><i class="fa-solid fa-xmark"></i></a>
+            </div>
+            
+            <div class="sidebar-item">
+                <a class="sidebar-link" href="#"><span>Skibidi</span></a>
+            </div>
+
+            <div class="sidebar-item">
+                <a class="sidebar-link" href="#"><span>Among Us</span></a>
+            </div>
+
+            <div class="sidebar-item">
+                <a class="sidebar-link" href="#"><span>Fortnite</span></a>
+            </div>
+
+            <div class="sidebar-item">
+                <a class="sidebar-link" href="nuts.html"><span>Crush My Nuts With A Rock</span></a>
+            </div>
+
+        </div>
+
+        <header>
+            <a class="sidemenu-toggle"><i class="fa-solid fa-bars"></i></a>
+            <a class="home-button"><h1>Sigma Skibidi</h1></a>
+        </header>
+
         <h2>The Movie</h2>
         <h3>Starring the 67 kid</h3>
-        <a href="nuts.html"><p>Crush my nuts with a rock</p></a>
+
+        <script>
+
+            const sidebar = document.getElementById("sidebar");
+            const butts = document.getElementsByClassName("sidemenu-toggle");
+
+            function toggleSidemenu(e) {
+                var current = sidebar.style.display;
+                sidebar.style.display = current == "block" ? "none" : "block";
+            }
+
+            for (element of butts) {
+                element.onclick = function() { toggleSidemenu(element) };
+            }
+
+        </script>
     </body>
 </html>
